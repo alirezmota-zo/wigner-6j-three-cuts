@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint and identify the exact repository commit."
+title: "Three rectangular cuts of Wigner 6j matrices"
+authors:
+  - family-names: Motavalli
+    given-names: Ali Reza
+    orcid: "https://orcid.org/0009-0002-7640-125X"
+date-released: 2026-12-25
+url: "https://github.com/alirezmota-zo/wigner-6j-three-cuts"
+repository-code: "https://github.com/alirezmota-zo/wigner-6j-three-cuts"
+license: CC-BY-4.0
+preferred-citation:
+  type: unpublished
+  title: "Three rectangular cuts of Wigner 6j matrices"
+  authors:
+    - family-names: Motavalli
+      given-names: Ali Reza
+      orcid: "https://orcid.org/0009-0002-7640-125X"
+  year: 2026
+  url: "https://github.com/alirezmota-zo/wigner-6j-three-cuts"
