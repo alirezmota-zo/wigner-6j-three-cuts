@@ -29,3 +29,7 @@ This work by Ali Reza Motavalli is licensed under [Creative Commons Attribution 
 ## Revision record
 
 OpenAI Codex assisted with the citation review, editing and typesetting of this revision. The [revision record](REVISION-2026-12-26.md) distinguishes these edits from the earlier proof checks. The original contribution disclosures remain in the manuscripts.
+
+---
+
+[Voluntary gifts](https://alirezmota-zo.github.io/donate)
